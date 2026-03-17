@@ -1,0 +1,14 @@
+# Ne JAMAIS pousser ça sur GitHub
+.env
+
+# Fichiers Python inutiles
+__pycache__/
+*.pyc
+*.pyo
+
+# Environnements virtuels
+.venv/
+venv/
+
+# Fichiers système
+.DS_Store
